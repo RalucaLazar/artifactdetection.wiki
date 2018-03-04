@@ -20,7 +20,7 @@
 
     * git push origin 'your branch' --force
 
-   ###  After this -> pull request from gitHub
+   ###  After this -> pull request from gitHub.
 
 
 
