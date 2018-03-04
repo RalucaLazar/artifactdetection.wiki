@@ -1,4 +1,4 @@
-###For each task we will create a branch with a representative name (eg artifact_segmentation, artifact_conversion, etc
+### For each task we will create a branch with a representative name (eg artifact_segmentation, artifact_conversion, etc
 ).
 ### For each commit, we will explain exactly what we did to avoid redundant work.
 ### To merge a new branch, we will follow the steps:
